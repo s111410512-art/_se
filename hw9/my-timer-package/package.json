@@ -1,0 +1,12 @@
+{
+  "name": "fatkie-timer",
+  "version": "1.0.1",
+  "description": "easy use timer",
+  "license": "ISC",
+  "author": "fatkie",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "fatkie"
+  }
+}
